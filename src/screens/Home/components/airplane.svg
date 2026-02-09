@@ -1,0 +1,23 @@
+const AirplaneSVG = () => (
+  <svg
+    version="1.1"
+    id="Layer_1"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 512 512"
+    fill="currentColor"
+    style={{ width: "50px", height: "50px" }} // Adjust dimensions as needed
+  >
+    <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
+    <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g>
+    <g id="SVGRepo_iconCarrier">
+      {/* SVG paths here */}
+      <path
+        style={{ fill: "#E8E8E8" }}
+        d="M462.932,273.761L462.932,273.761c-25.11,0-48.931-11.126-65.045-30.384l0,0 c-13.643-16.302-33.809-25.722-55.067-25.722H117.989c-10.312,0-19.579-6.288-23.39-15.869l-25.549-64.231 c-5.135-12.908-17.622-21.38-31.514-21.38H19.803C8.866,116.175,0,125.041,0,135.978v61.148 c0,94.812,76.859,171.671,171.671,171.671h294.361c25.388,0,45.968-20.581,45.968-45.968l0,0"
+      ></path>
+      {/* Add other paths here */}
+    </g>
+  </svg>
+);
+
+export default AirplaneSVG;

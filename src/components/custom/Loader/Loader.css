@@ -1,0 +1,79 @@
+/* @keyframes react-spinners-HashLoader-before {
+  0% {
+    width: 10px;
+    box-shadow: rgba(54, 215, 183, 0.75) 20px -10px,
+      rgba(54, 215, 183, 0.75) -20px 10px;
+  }
+  35% {
+    width: 50px;
+    box-shadow: rgba(54, 215, 183, 0.75) 0px -10px,
+      rgba(54, 215, 183, 0.75) 0px 10px;
+  }
+  70% {
+    width: 10px;
+    box-shadow: rgba(54, 215, 183, 0.75) -20px -10px,
+      rgba(54, 215, 183, 0.75) 20px 10px;
+  }
+  100% {
+    box-shadow: rgba(54, 215, 183, 0.75) 20px -10px,
+      rgba(54, 215, 183, 0.75) -20px 10px;
+  }
+}
+
+@keyframes react-spinners-HashLoader-after {
+  0% {
+    height: 10px;
+    box-shadow: rgb(54, 215, 183) 10px 20px, rgb(54, 215, 183) -10px -20px;
+  }
+  35% {
+    height: 50px;
+    box-shadow: rgb(54, 215, 183) 10px 0px, rgb(54, 215, 183) -10px 0px;
+  }
+  70% {
+    height: 10px;
+    box-shadow: rgb(54, 215, 183) 10px -20px, rgb(54, 215, 183) -10px 20px;
+  }
+  100% {
+    box-shadow: rgb(54, 215, 183) 10px 20px, rgb(54, 215, 183) -10px -20px;
+  }
+} */
+
+.route-loader-container {
+  .route-loader {
+    width: 200px;
+    aspect-ratio: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    display: grid;
+    background: #fff;
+    filter: blur(3px) contrast(7) hue-rotate(290deg);
+    filter: #b8a134;
+    mix-blend-mode: darken;
+  }
+  .route-loader:before {
+    content: "";
+    margin: auto;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: #b8a134;
+    background: currentColor;
+    box-shadow:
+      -60px 0,
+      60px 0,
+      0 60px,
+      0 -60px;
+    animation: l6 1s infinite alternate;
+  }
+}
+@keyframes l6 {
+  90%,
+  100% {
+    box-shadow:
+      -20px 0,
+      20px 0,
+      0 20px,
+      0 -20px;
+    transform: rotate(180deg);
+  }
+}

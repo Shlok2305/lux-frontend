@@ -1,0 +1,9 @@
+.login-container{
+  /* display: grid; */
+  /* grid-template-rows: 8fr 1fr; */
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* max-width: 1200px; */
+  min-height: calc(100dvh - 296px);
+  /* margin: 0 auto; */
+}

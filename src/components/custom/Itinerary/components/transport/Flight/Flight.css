@@ -1,0 +1,101 @@
+.flight-wrapper {
+  position: relative;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem 1rem;
+
+  .flight-heading{
+    grid-column: span 3;
+    text-align: left;
+    position: relative;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+
+    &::before {
+      content: "";
+      position: absolute;
+      display: block;
+      background-color: #ff5b00;
+      left: -1rem;
+      top: 3px;
+      width: 6px;
+      height: 2rem;
+      border-radius: 3px;
+    } 
+  }
+  .flight-departure,
+  .flight-arrival {
+    width: 70px;
+    height: 70px;
+    background: #111a84;
+    border-radius: 12px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+  }
+
+  .flight-journey {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+    .flight-journey-from {
+      min-width: max-content;
+    }
+
+    .flight-journey-rule {
+      width: 200px;
+      border-bottom: solid 1px #cfcece;
+      position: relative;
+      margin: 15px 15px 10px 15px;
+
+      &::before,
+      &::after {
+        content: "";
+        height: 5px;
+        width: 5px;
+        border-radius: 4px;
+        border: solid 1px #4a4a4a;
+        background: #fff;
+        position: absolute;
+        top: -2px;
+        display: inline-block;
+        left: 0;
+      }
+
+      &::after {
+        right: 0;
+        left:unset;
+      }
+    }
+
+    .flight-journey-to {
+      min-width: max-content;
+    }
+  }
+
+  .flight-description {
+
+    .flight-baggage {
+      display: grid;
+      gap: 5px;
+
+      .flight-baggage-cabin,
+      .flight-baggage-checkin{
+        display: grid;
+        grid-auto-flow: column;
+        align-items: center;
+        justify-content: start;
+        gap: 5px;
+        svg{
+          display: inline-block;
+        }
+      }
+    }
+  }
+}

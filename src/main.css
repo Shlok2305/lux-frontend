@@ -1,0 +1,7 @@
+@import "@fontsource-variable/dancing-script";
+@import "@fontsource/kalam";
+@import "@fontsource/spectral";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
